@@ -20,4 +20,8 @@
     <ProjectReference Include="..\ECommerce.InfraStructure\ECommerce.InfraStructure.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Files\images\products\" />
+  </ItemGroup>
+
 </Project>
